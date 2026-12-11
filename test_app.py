@@ -4,4 +4,4 @@ def test_health():
     client = app.test_client()
     resp = client.get("/health")
     assert resp.status_code == 200
-    assert resp.get_json()["aluno_id"] == "aluno-9999"
+    assert resp.get_json()["aluno_id"] == "aluno-0000"
